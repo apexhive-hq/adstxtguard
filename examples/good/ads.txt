@@ -1,0 +1,7 @@
+# Authorized digital sellers for example.com
+OWNERDOMAIN=example.com
+MANAGERDOMAIN=example.com
+CONTACT=adops@example.com
+INVENTORYPARTNERDOMAIN=partner.example.com
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+appnexus.com, 1234, RESELLER, 0675c17ef295ee36

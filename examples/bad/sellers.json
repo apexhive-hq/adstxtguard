@@ -1,0 +1,11 @@
+{
+  "sellers": [
+    { "seller_id": "dup", "seller_type": "PUBLISHER", "domain": "a.example" },
+    { "seller_id": "dup", "seller_type": "PUBLISHER", "domain": "b.example" },
+    { "seller_id": "x", "seller_type": "UNKNOWN" },
+    { "seller_id": "", "seller_type": "PUBLISHER" },
+    { "seller_type": "PUBLISHER" },
+    { "seller_id": "bad-domain", "seller_type": "PUBLISHER", "domain": "http://not-a-host" },
+    { "seller_id": "mismatch-direct", "seller_type": "INTERMEDIARY", "domain": "example.com" }
+  ]
+}

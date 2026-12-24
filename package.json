@@ -1,0 +1,48 @@
+{
+  "name": "adstxtguard",
+  "version": "1.0.0",
+  "description": "Offline CLI that checks local ads.txt, app-ads.txt, and sellers.json for IAB syntax, required fields, and same-tree cross-consistency. Report-only: no rewrites, no crawls, no remote sellers.json fetches, no ports, no registry, no Git.",
+  "license": "MIT",
+  "author": "ApexHive Labs <apexhive.hq@proton.me>",
+  "homepage": "https://github.com/apexhive-hq/adstxtguard",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/apexhive-hq/adstxtguard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/apexhive-hq/adstxtguard/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "bin": {
+    "adstxtguard": "bin/adstxtguard.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "LICENSE",
+    "README.md",
+    "SECURITY.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test --test-reporter=spec test/*.test.js",
+    "test:e2e": "node --test --test-reporter=spec test/e2e/*.test.js",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "build:prod": "node scripts/build-prod.mjs",
+    "adstxtguard": "node bin/adstxtguard.js"
+  },
+  "keywords": [
+    "ads.txt",
+    "app-ads.txt",
+    "sellers.json",
+    "iab",
+    "cli"
+  ],
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "typescript": "~5.9.3"
+  }
+}

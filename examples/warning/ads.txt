@@ -1,0 +1,7 @@
+# Warnings only: missing cert, dual relationship, unknown variable
+OWNERDOMAIN=example.com
+CONTACT=adops@example.com
+CUSTOMFLAG=ok
+google.com, pub-warning, DIRECT
+google.com, pub-warning, RESELLER, f08c47fec0942fa0
+appnexus.com, missing-seller, DIRECT, f08c47fec0942fa0

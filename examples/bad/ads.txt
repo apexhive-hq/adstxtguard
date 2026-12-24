@@ -1,0 +1,11 @@
+# Intentionally invalid inventory records
+, missing-domain, DIRECT
+google.com, , DIRECT, f08c47fec0942fa0
+not a domain!, 999, DIRECT
+http://google.com, 1000, DIRECT
+google.com, 2000, AGENCY
+google.com, 3000, DIRECT, f08c47fec0942fa0, extra
+google.com, mismatch-direct, DIRECT, f08c47fec0942fa0
+OWNERDOMAIN=
+OWNERDOMAIN=http://not-a-host
+CONTACT=adops@example.com

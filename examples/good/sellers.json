@@ -1,0 +1,19 @@
+{
+  "contact_email": "ssp@exchange.example",
+  "contact_address": "1 Exchange Way",
+  "version": "1.0",
+  "sellers": [
+    {
+      "seller_id": "pub-0000000000000000",
+      "seller_type": "PUBLISHER",
+      "name": "Example Publisher",
+      "domain": "example.com"
+    },
+    {
+      "seller_id": "1234",
+      "seller_type": "INTERMEDIARY",
+      "name": "Example Reseller",
+      "domain": "reseller.example"
+    }
+  ]
+}
